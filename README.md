@@ -7,7 +7,7 @@
 Laravel · React · MySQL · Tailwind CSS  
 📍 Alexandria, Egypt
 
-[Email](mailto:ahmednoaman002@gmail.com) • [LinkedIn](https://www.linkedin.com/in/ahmed-noaman-71b22320a/) • [Portfolio](#)
+[Email](mailto:ahmednoaman002@gmail.com) • [LinkedIn](https://www.linkedin.com/in/ahmed-noaman-71b22320a/) • [https://ahmednoaman.vercel.app/](#)
 
 </div>
 
